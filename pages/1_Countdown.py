@@ -27,6 +27,7 @@ images = (
     list(image_folder.glob("*.jpg"))
     + list(image_folder.glob("*.jpeg"))
     + list(image_folder.glob("*.png"))
+    + list(image_folder.glob("*.JPG"))
 )
 
 image_data = []

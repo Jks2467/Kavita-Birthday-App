@@ -17,7 +17,7 @@ st.set_page_config(
 # IMPORTANT: Set the actual birthday here
 birthday = datetime(2026, 12, 9, 0, 0, 0)
 
-birthday_image_path = Path("assets/birthday.jpg")
+birthday_image_path = Path("assets/birthday.JPG")
 
 birthday_image = ""
 

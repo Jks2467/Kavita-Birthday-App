@@ -386,7 +386,7 @@ if (images.length > 0) {{
 
         slides[currentImage].classList.add("active");
 
-    }}, 5000);
+    }}, 2000);
 
 }}
 
